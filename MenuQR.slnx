@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/MenuQR.Api/MenuQR.Api.csproj" />
+    <Project Path="backend/MenuQR.Application/MenuQR.Application.csproj" />
+    <Project Path="backend/MenuQR.Domain/MenuQR.Domain.csproj" />
+    <Project Path="backend/MenuQR.Infrastructure/MenuQR.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/frontend/">
+    <Project Path="frontend/MenuQR.Web.csproj" />
+  </Folder>
+</Solution>
